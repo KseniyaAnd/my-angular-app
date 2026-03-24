@@ -1,0 +1,6 @@
+<h2>Countries</h2>
+<ul>
+  @for (item of countries; track $index) {
+    {{ item.name }} ({{ item.code }}) — {{ item.capital }}
+  }
+</ul>
